@@ -1,0 +1,34 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050505"/>
+      <stop offset="1" stop-color="#181818"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="280" y1="130" x2="920" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD700" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFB800" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="32" fill="url(#bg)"/>
+  <circle cx="990" cy="120" r="140" fill="#FFD700" fill-opacity="0.08"/>
+  <circle cx="200" cy="520" r="180" fill="#FFD700" fill-opacity="0.05"/>
+  <rect x="72" y="72" width="1056" height="486" rx="28" fill="#0E0E0E" stroke="#2B2B2B"/>
+  <rect x="110" y="120" width="980" height="330" rx="24" fill="#121212"/>
+  <rect x="110" y="120" width="980" height="72" rx="24" fill="#171717"/>
+  <circle cx="150" cy="156" r="8" fill="#FF5F57"/>
+  <circle cx="178" cy="156" r="8" fill="#FEBC2E"/>
+  <circle cx="206" cy="156" r="8" fill="#28C840"/>
+  <rect x="146" y="232" width="340" height="18" rx="9" fill="#FFD700" fill-opacity="0.92"/>
+  <rect x="146" y="272" width="480" height="16" rx="8" fill="#F4F4F5" fill-opacity="0.88"/>
+  <rect x="146" y="304" width="520" height="16" rx="8" fill="#A1A1AA" fill-opacity="0.35"/>
+  <rect x="146" y="336" width="430" height="16" rx="8" fill="#A1A1AA" fill-opacity="0.25"/>
+  <rect x="146" y="406" width="180" height="44" rx="22" fill="#FFD700"/>
+  <rect x="346" y="406" width="200" height="44" rx="22" fill="#1C1C1C" stroke="#333333"/>
+  <rect x="708" y="230" width="300" height="170" rx="24" fill="url(#accent)" fill-opacity="0.22" stroke="#5C4A00"/>
+  <rect x="744" y="266" width="82" height="98" rx="14" fill="#FFD700" fill-opacity="0.82"/>
+  <rect x="842" y="286" width="124" height="18" rx="9" fill="#FFF8D6"/>
+  <rect x="842" y="320" width="96" height="14" rx="7" fill="#FFF8D6" fill-opacity="0.78"/>
+  <rect x="842" y="350" width="72" height="14" rx="7" fill="#FFF8D6" fill-opacity="0.58"/>
+  <text x="146" y="380" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="64" font-weight="700">QueryBe</text>
+  <text x="146" y="510" fill="#D4D4D8" font-family="Arial, sans-serif" font-size="30">Premium source code marketplace for developers</text>
+</svg>

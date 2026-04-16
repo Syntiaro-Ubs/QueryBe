@@ -1,0 +1,52 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="contactBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a2a2a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="contactAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffed4e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#contactBg)"/>
+  
+  <!-- Email contact -->
+  <g transform="translate(100, 100)">
+    <rect x="0" y="0" width="250" height="180" rx="15" fill="rgba(255,215,0,0.1)" stroke="rgba(255,215,0,0.3)" stroke-width="2"/>
+    <text x="125" y="30" text-anchor="middle" fill="#ffd700" font-family="monospace" font-size="16" font-weight="bold">EMAIL SUPPORT</text>
+    <rect x="20" y="50" width="210" height="120" rx="10" fill="rgba(255,255,255,0.05)"/>
+    <text x="30" y="75" fill="#ffffff" font-family="monospace" font-size="12">📧 support@querybe.com</text>
+    <text x="30" y="95" fill="#ffffff" font-family="monospace" font-size="10">Response within 24 hours</text>
+    <text x="30" y="115" fill="#ffffff" font-family="monospace" font-size="10">Mon-Fri: 9AM - 6PM PST</text>
+    <text x="30" y="135" fill="#ffffff" font-family="monospace" font-size="10">Weekends: Email only</text>
+  </g>
+  
+  <!-- Live chat -->
+  <g transform="translate(450, 100)">
+    <circle cx="125" cy="90" r="80" fill="rgba(255,215,0,0.1)" stroke="rgba(255,215,0,0.3)" stroke-width="2"/>
+    <text x="125" y="40" text-anchor="middle" fill="#ffd700" font-family="monospace" font-size="14" font-weight="bold">LIVE CHAT</text>
+    <rect x="45" y="60" width="160" height="60" rx="8" fill="rgba(255,255,255,0.05)"/>
+    <text x="55" y="80" fill="#ffffff" font-family="monospace" font-size="10">💬 Available now</text>
+    <text x="55" y="95" fill="#ffffff" font-family="monospace" font-size="10">Average wait: 2 min</text>
+    <text x="55" y="110" fill="#ffffff" font-family="monospace" font-size="10">24/7 for premium users</text>
+  </g>
+  
+  <!-- Office location -->
+  <g transform="translate(250, 350)">
+    <rect x="0" y="0" width="300" height="180" rx="15" fill="rgba(255,215,0,0.1)" stroke="rgba(255,215,0,0.3)" stroke-width="2"/>
+    <text x="150" y="30" text-anchor="middle" fill="#ffd700" font-family="monospace" font-size="16" font-weight="bold">OFFICE LOCATION</text>
+    <rect x="20" y="50" width="260" height="120" rx="10" fill="rgba(255,255,255,0.05)"/>
+    <text x="30" y="75" fill="#ffffff" font-family="monospace" font-size="12">📍 San Francisco, CA</text>
+    <text x="30" y="95" fill="#ffffff" font-family="monospace" font-size="10">123 Developer Lane</text>
+    <text x="30" y="110" fill="#ffffff" font-family="monospace" font-size="10">Suite 400</text>
+    <text x="30" y="125" fill="#ffffff" font-family="monospace" font-size="10">CA 94105, USA</text>
+    <text x="30" y="145" fill="#ffffff" font-family="monospace" font-size="10">By appointment only</text>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="200" cy="200" r="3" fill="#ffd700" opacity="0.6"/>
+  <circle cx="600" cy="150" r="2" fill="#ffd700" opacity="0.4"/>
+  <circle cx="150" cy="450" r="4" fill="#ffd700" opacity="0.5"/>
+  <circle cx="500" cy="500" r="2" fill="#ffd700" opacity="0.7"/>
+</svg>
