@@ -64,12 +64,12 @@ export default function Sell() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full glass text-brand-yellow text-[10px] font-mono font-medium uppercase tracking-[0.3em] mb-8">
+            <span className="inline-block px-4 py-1.5 rounded-full glass text-brand-neon text-[10px] font-mono font-medium uppercase tracking-[0.3em] mb-8">
               Seller Program
             </span>
             <h1 className="text-3xl md:text-5xl tracking-tighter text-white mb-6 leading-none">
               Turn your code <br />
-              <span className="text-brand-yellow italic font-light">into revenue.</span>
+              <span className="text-brand-neon italic font-light">into revenue.</span>
             </h1>
             <p className="text-lg font-light text-gray-400 mb-8 leading-relaxed">
               Join thousands of developers who earn passive income by selling their high-quality source code, scripts, and applications on QueryBe.
@@ -93,7 +93,7 @@ export default function Sell() {
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
             className="relative"
           >
-            <div className="absolute inset-0 bg-brand-yellow/10 blur-[100px] rounded-full -z-10" />
+            <div className="absolute inset-0 bg-brand-neon/10 blur-[100px] rounded-full -z-10" />
             <div className="glass rounded-[40px] p-4 md:p-6 border border-white/10 relative z-10">
               <img 
                 src={sellHeroIllustration} 
@@ -113,13 +113,13 @@ export default function Sell() {
               exit={{ opacity: 0, y: -40 }}
               className="mb-40 glass rounded-[40px] p-8 md:p-20 shadow-2xl border border-white/10 relative overflow-hidden"
             >
-              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand-yellow to-transparent opacity-50" />
+              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand-neon to-transparent opacity-50" />
               
               <div className="max-w-3xl mx-auto">
                 {submitted ? (
                   <div className="text-center py-20">
-                    <div className="w-24 h-24 bg-brand-yellow/10 rounded-full flex items-center justify-center mx-auto mb-10 shadow-[0_0_40px_rgba(255,215,0,0.2)]">
-                      <CheckCircle size={48} className="text-brand-yellow" />
+                    <div className="w-24 h-24 bg-brand-neon/10 rounded-full flex items-center justify-center mx-auto mb-10 shadow-[0_0_40px_rgba(210,255,77,0.2)]">
+                      <CheckCircle size={48} className="text-brand-neon" />
                     </div>
                     <h2 className="text-3xl text-white mb-6 tracking-tighter">Project Submitted!</h2>
                     <p className="text-gray-400 font-light text-lg">Our team will review your project and link within 24-48 hours.</p>
@@ -133,20 +133,20 @@ export default function Sell() {
                     <form onSubmit={handleSubmit(onSubmit)} className="space-y-10">
                       <div className="grid md:grid-cols-2 gap-10">
                         <div className="space-y-3">
-                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-yellow/70 ml-1">Project Title</label>
+                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-neon/70 ml-1">Project Title</label>
                           <input 
                             {...register('title')}
                             type="text" 
                             placeholder="e.g. Modern E-commerce Starter"
-                            className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.title ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-yellow/30'}`}
+                            className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.title ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-neon/30'}`}
                           />
                           {errors.title && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {errors.title.message}</p>}
                         </div>
                         <div className="space-y-3">
-                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-yellow/70 ml-1">Category</label>
+                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-neon/70 ml-1">Category</label>
                           <select 
                             {...register('category')}
-                            className="w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 focus:ring-brand-yellow/30 transition-all appearance-none text-white"
+                            className="w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 focus:ring-brand-neon/30 transition-all appearance-none text-white"
                           >
                             <option className="bg-brand-black">E-commerce</option>
                             <option className="bg-brand-black">SaaS Boilerplate</option>
@@ -159,14 +159,14 @@ export default function Sell() {
                       </div>
 
                       <div className="space-y-3">
-                        <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-yellow/70 ml-1">Project Link (GitHub, Demo, or Drive)</label>
+                        <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-neon/70 ml-1">Project Link (GitHub, Demo, or Drive)</label>
                         <div className="relative">
-                          <LinkIcon className="absolute left-6 top-1/2 -translate-y-1/2 text-brand-yellow/50" size={18} />
+                          <LinkIcon className="absolute left-6 top-1/2 -translate-y-1/2 text-brand-neon/50" size={18} />
                           <input 
                             {...register('link')}
                             type="url" 
                             placeholder="https://github.com/your-username/project"
-                            className={`w-full pl-14 pr-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.link ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-yellow/30'}`}
+                            className={`w-full pl-14 pr-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.link ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-neon/30'}`}
                           />
                         </div>
                         {errors.link && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {errors.link.message}</p>}
@@ -174,37 +174,37 @@ export default function Sell() {
 
                       <div className="grid md:grid-cols-2 gap-10">
                         <div className="space-y-3">
-                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-yellow/70 ml-1">Price (USD)</label>
+                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-neon/70 ml-1">Price (USD)</label>
                           <div className="relative">
-                            <DollarSign className="absolute left-6 top-1/2 -translate-y-1/2 text-brand-yellow/50" size={18} />
+                            <DollarSign className="absolute left-6 top-1/2 -translate-y-1/2 text-brand-neon/50" size={18} />
                             <input 
                               {...register('price')}
                               type="number" 
                               placeholder="49"
-                              className={`w-full pl-14 pr-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.price ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-yellow/30'}`}
+                              className={`w-full pl-14 pr-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.price ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-neon/30'}`}
                             />
                           </div>
                           {errors.price && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {errors.price.message}</p>}
                         </div>
                         <div className="space-y-3">
-                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-yellow/70 ml-1">Tags (comma separated)</label>
+                          <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-neon/70 ml-1">Tags (comma separated)</label>
                           <input 
                             {...register('tags')}
                             type="text" 
                             placeholder="React, Next.js, Stripe"
-                            className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.tags ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-yellow/30'}`}
+                            className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white placeholder:text-gray-600 ${errors.tags ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-neon/30'}`}
                           />
                           {errors.tags && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {errors.tags.message}</p>}
                         </div>
                       </div>
 
                       <div className="space-y-3">
-                        <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-yellow/70 ml-1">Description</label>
+                        <label className="text-[10px] font-mono font-medium uppercase tracking-[0.2em] text-brand-neon/70 ml-1">Description</label>
                         <textarea 
                           {...register('description')}
                           rows={4}
                           placeholder="Describe what your project does and what's included..."
-                          className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all resize-none text-white placeholder:text-gray-600 ${errors.description ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-yellow/30'}`}
+                          className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all resize-none text-white placeholder:text-gray-600 ${errors.description ? 'ring-2 ring-red-500/50 border-red-500/50' : 'focus:ring-brand-neon/30'}`}
                         ></textarea>
                         {errors.description && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {errors.description.message}</p>}
                       </div>
@@ -256,7 +256,7 @@ export default function Sell() {
         </div>
 
         <div className="mt-20 glass rounded-[40px] p-12 md:p-20 relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-yellow/5 blur-[100px] rounded-full -z-10 translate-x-1/2 -translate-y-1/2" />
+          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-neon/5 blur-[100px] rounded-full -z-10 translate-x-1/2 -translate-y-1/2" />
           
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-2xl md:text-4xl text-white mb-12 tracking-tighter leading-none">Why sell on QueryBe?</h2>
@@ -278,7 +278,7 @@ export default function Sell() {
 function BenefitCard({ icon, title, description }) {
   return (
     <div className="p-10 glass rounded-[32px] border border-white/5 transition-all duration-500 group">
-      <div className="w-16 h-16 glass rounded-2xl flex items-center justify-center mb-8 text-brand-yellow transition-colors">
+      <div className="w-16 h-16 glass rounded-2xl flex items-center justify-center mb-8 text-brand-neon transition-colors">
         {icon}
       </div>
       <h3 className="text-2xl font-display text-white mb-4 tracking-tight">{title}</h3>
@@ -291,7 +291,7 @@ function CheckItem({ text }) {
   return (
     <div className="flex items-center gap-6 group">
       <div className="w-10 h-10 glass rounded-full flex items-center justify-center shrink-0 transition-colors">
-        <CheckCircle size={20} className="text-brand-yellow" strokeWidth={2} />
+        <CheckCircle size={20} className="text-brand-neon" strokeWidth={2} />
       </div>
       <span className="text-gray-300 font-light text-lg">{text}</span>
     </div>

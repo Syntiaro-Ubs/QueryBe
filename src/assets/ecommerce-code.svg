@@ -5,17 +5,17 @@
       <stop offset="100%" style="stop-color:#2a2a2a;stop-opacity:1" />
     </linearGradient>
     <linearGradient id="codeAccent" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#ffed4e;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#D2FF4D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E3FF8A;stop-opacity:1" />
     </linearGradient>
   </defs>
   <rect width="600" height="400" fill="url(#codeBg)"/>
   
   <!-- Code editor mockup -->
-  <rect x="20" y="20" width="560" height="360" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,215,0,0.2)" stroke-width="1"/>
+  <rect x="20" y="20" width="560" height="360" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(210,255,77,0.2)" stroke-width="1"/>
   
   <!-- Title bar -->
-  <rect x="20" y="20" width="560" height="40" rx="10" fill="rgba(255,215,0,0.1)"/>
+  <rect x="20" y="20" width="560" height="40" rx="10" fill="rgba(210,255,77,0.1)"/>
   <circle cx="40" cy="40" r="6" fill="#ff5f57"/>
   <circle cx="60" cy="40" r="6" fill="#ffbd2e"/>
   <circle cx="80" cy="40" r="6" fill="#28ca42"/>
@@ -56,8 +56,8 @@
   <text x="40" y="270" fill="#ffffff" font-family="monospace" font-size="14">}</text>
   
   <!-- Decorative elements -->
-  <rect x="450" y="300" width="100" height="60" rx="5" fill="rgba(255,215,0,0.1)"/>
-  <text x="475" y="320" text-anchor="middle" fill="#ffd700" font-family="monospace" font-size="10">Stripe</text>
-  <text x="475" y="335" text-anchor="middle" fill="#ffd700" font-family="monospace" font-size="10">Payment</text>
+  <rect x="450" y="300" width="100" height="60" rx="5" fill="rgba(210,255,77,0.1)"/>
+  <text x="475" y="320" text-anchor="middle" fill="#D2FF4D" font-family="monospace" font-size="10">Stripe</text>
+  <text x="475" y="335" text-anchor="middle" fill="#D2FF4D" font-family="monospace" font-size="10">Payment</text>
   <text x="475" y="350" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="8">Integrated</text>
 </svg>

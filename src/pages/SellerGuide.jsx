@@ -35,11 +35,11 @@ export default function SellerGuide() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full glass text-brand-yellow text-[10px] font-mono font-medium uppercase tracking-[0.3em] mb-8">
+            <span className="inline-block px-4 py-1.5 rounded-full glass text-brand-neon text-[10px] font-mono font-medium uppercase tracking-[0.3em] mb-8">
               Documentation
             </span>
             <h1 className="text-3xl md:text-5xl tracking-tighter text-white mb-6 leading-none">
-              Seller <span className="text-brand-yellow italic font-light">Guide</span>
+              Seller <span className="text-brand-neon italic font-light">Guide</span>
             </h1>
             <p className="max-w-2xl mx-auto text-lg font-light text-gray-400 leading-relaxed">
               Everything you need to know about listing, selling, and earning on the QueryBe marketplace.
@@ -68,7 +68,7 @@ export default function SellerGuide() {
             number="01"
             title="Quality Standards"
             description="We maintain a high bar for all source code listed on our platform to ensure customer satisfaction and repeat business."
-            icon={<Code2 className="text-brand-yellow" size={32} />}
+            icon={<Code2 className="text-brand-neon" size={32} />}
           >
             <div className="grid md:grid-cols-2 gap-8 mt-12">
               <RequirementCard 
@@ -95,23 +95,23 @@ export default function SellerGuide() {
             number="02"
             title="Pricing & Commissions"
             description="Our transparent fee structure is designed to reward developers for their hard work."
-            icon={<DollarSign className="text-brand-yellow" size={32} />}
+            icon={<DollarSign className="text-brand-neon" size={32} />}
           >
             <div className="mt-12 glass rounded-3xl p-8 md:p-12 border border-white/10">
               <div className="grid md:grid-cols-3 gap-12 text-center">
                 <div>
                   <h4 className="text-4xl font-display font-medium text-white mb-2">85%</h4>
-                  <p className="text-[10px] font-mono text-brand-yellow uppercase tracking-widest">Seller Share</p>
+                  <p className="text-[10px] font-mono text-brand-neon uppercase tracking-widest">Seller Share</p>
                   <p className="text-xs text-gray-500 mt-4">You keep the vast majority of every sale made on the platform.</p>
                 </div>
                 <div>
                   <h4 className="text-4xl font-display font-medium text-white mb-2">15%</h4>
-                  <p className="text-[10px] font-mono text-brand-yellow uppercase tracking-widest">Platform Fee</p>
+                  <p className="text-[10px] font-mono text-brand-neon uppercase tracking-widest">Platform Fee</p>
                   <p className="text-xs text-gray-500 mt-4">Covers hosting, payment processing, and marketing for your assets.</p>
                 </div>
                 <div>
                   <h4 className="text-4xl font-display font-medium text-white mb-2">Net-30</h4>
-                  <p className="text-[10px] font-mono text-brand-yellow uppercase tracking-widest">Payout Cycle</p>
+                  <p className="text-[10px] font-mono text-brand-neon uppercase tracking-widest">Payout Cycle</p>
                   <p className="text-xs text-gray-500 mt-4">Earnings are processed and sent to your account every 30 days.</p>
                 </div>
               </div>
@@ -123,7 +123,7 @@ export default function SellerGuide() {
             number="03"
             title="Submission Process"
             description="Follow these steps to get your project live on the QueryBe marketplace."
-            icon={<Zap className="text-brand-yellow" size={32} />}
+            icon={<Zap className="text-brand-neon" size={32} />}
           >
             <div className="mt-12 space-y-6">
               <StepItem 
@@ -154,7 +154,7 @@ export default function SellerGuide() {
             number="04"
             title="Licensing Models"
             description="We offer three standard licensing types to protect your intellectual property."
-            icon={<Shield className="text-brand-yellow" size={32} />}
+            icon={<Shield className="text-brand-neon" size={32} />}
           >
             <div className="grid md:grid-cols-3 gap-8 mt-12">
               <LicenseCard 
@@ -176,7 +176,7 @@ export default function SellerGuide() {
         {/* Final CTA */}
         <div className="mt-24 text-center">
           <div className="glass p-12 md:p-20 rounded-[48px] border border-white/10 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-brand-yellow/10 blur-[80px] rounded-full -z-10" />
+            <div className="absolute top-0 right-0 w-64 h-64 bg-brand-neon/10 blur-[80px] rounded-full -z-10" />
             <h2 className="text-3xl md:text-4xl font-display text-white mb-8 tracking-tighter">Ready to start earning?</h2>
             <p className="text-gray-400 text-lg font-light mb-12 max-w-2xl mx-auto">
               Join our community of elite developers and turn your side projects into a sustainable revenue stream.
@@ -221,8 +221,8 @@ function GuideSection({ number, title, description, icon, children }) {
 
 function RequirementCard({ title, description }) {
   return (
-    <div className="p-8 glass rounded-2xl border border-white/5 hover:border-brand-yellow/20 transition-all group">
-      <CheckCircle2 className="text-brand-yellow/40 mb-4 group-hover:text-brand-yellow transition-colors" size={20} />
+    <div className="p-8 glass rounded-2xl border border-white/5 hover:border-brand-neon/20 transition-all group">
+      <CheckCircle2 className="text-brand-neon/40 mb-4 group-hover:text-brand-neon transition-colors" size={20} />
       <h4 className="text-white font-display font-light mb-2">{title}</h4>
       <p className="text-sm text-gray-500 font-light leading-relaxed">{description}</p>
     </div>
@@ -232,7 +232,7 @@ function RequirementCard({ title, description }) {
 function StepItem({ step, title, description }) {
   return (
     <div className="flex gap-6 items-start group">
-      <div className="w-10 h-10 glass rounded-full flex items-center justify-center shrink-0 border border-white/10 text-brand-yellow font-mono text-sm group-hover:bg-brand-yellow group-hover:text-brand-black transition-all">
+      <div className="w-10 h-10 glass rounded-full flex items-center justify-center shrink-0 border border-white/10 text-brand-neon font-mono text-sm group-hover:bg-brand-neon group-hover:text-brand-black transition-all">
         {step}
       </div>
       <div>
@@ -246,7 +246,7 @@ function StepItem({ step, title, description }) {
 function LicenseCard({ type, description }) {
   return (
     <div className="p-8 glass rounded-2xl border border-white/5 text-center">
-      <h4 className="text-brand-yellow font-mono text-[10px] uppercase tracking-widest mb-4">{type}</h4>
+      <h4 className="text-brand-neon font-mono text-[10px] uppercase tracking-widest mb-4">{type}</h4>
       <p className="text-sm text-white font-light leading-relaxed">{description}</p>
     </div>
   );

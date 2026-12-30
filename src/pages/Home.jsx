@@ -38,24 +38,24 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-b from-brand-black via-brand-black/30 to-brand-black z-10" />
           <div className="absolute inset-0 bg-gradient-to-r from-brand-black/75 via-brand-black/20 to-brand-black/75 z-10" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,215,0,0.08),transparent_55%)] z-10" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(210,255,77,0.08),transparent_55%)] z-10" />
         </div>
 
         <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 text-center relative z-20">
           {/* Decorative elements */}
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-brand-yellow/5 blur-[120px] rounded-full -z-10" />
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-brand-neon/5 blur-[120px] rounded-full -z-10" />
           
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full glass text-brand-yellow text-[10px] font-mono font-medium uppercase tracking-[0.3em] mb-6 shadow-[0_0_20px_rgba(255,215,0,0.1)]">
+            <span className="inline-block px-4 py-1.5 rounded-full glass text-brand-neon text-[10px] font-mono font-medium uppercase tracking-[0.3em] mb-6 shadow-[0_0_20px_rgba(210,255,77,0.1)]">
               Premium Source Code Marketplace
             </span>
             <h1 className="text-3xl md:text-5xl tracking-tighter text-white mb-6 leading-[0.95] font-light">
               Build faster with <br />
-              <span className="text-brand-yellow italic font-light">verified source code.</span>
+              <span className="text-brand-neon italic font-light">verified source code.</span>
             </h1>
             <p className="max-w-2xl mx-auto text-lg font-light text-gray-400 mb-8 leading-relaxed">
               The curated marketplace to buy and sell high-quality scripts, templates, and full applications. Production-ready code at your fingertips.
@@ -120,7 +120,7 @@ export default function Home() {
               <h2 className="text-3xl md:text-4xl font-display text-white mb-6 tracking-tight leading-none">Featured Listings</h2>
               <p className="text-gray-400 font-light text-lg">Hand-picked source code from our top sellers. Production-ready and verified.</p>
             </div>
-            <Link to="/marketplace" className="text-[10px] font-mono uppercase tracking-[0.2em] text-white border-b border-white/20 pb-2 hover:text-brand-yellow hover:border-brand-yellow transition-all">
+            <Link to="/marketplace" className="text-[10px] font-mono uppercase tracking-[0.2em] text-white border-b border-white/20 pb-2 hover:text-brand-neon hover:border-brand-neon transition-all">
               View All Assets
             </Link>
           </div>
@@ -151,7 +151,7 @@ export default function Home() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 border-y border-white/5 bg-brand-yellow/5">
+      <section className="py-16 border-y border-white/5 bg-brand-neon/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-12">
             <StatItem icon={<Users size={20} />} value="12k+" label="Active Developers" />
@@ -164,7 +164,7 @@ export default function Home() {
 
       {/* Developer Community Section */}
       <section className="py-16 bg-white/[0.01] border-y border-white/5 relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-brand-yellow/5 blur-[120px] rounded-full -z-10 translate-x-1/2 -translate-y-1/2" />
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-brand-neon/5 blur-[120px] rounded-full -z-10 translate-x-1/2 -translate-y-1/2" />
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-24 items-center">
@@ -176,7 +176,7 @@ export default function Home() {
             >
               <h2 className="text-4xl md:text-5xl mb-10 tracking-tighter leading-[0.9] text-white">
                 Built by developers, <br />
-                <span className="text-brand-yellow italic font-light">for developers.</span>
+                <span className="text-brand-neon italic font-light">for developers.</span>
               </h2>
               <p className="text-gray-400 font-light text-xl mb-12 leading-relaxed">
                 QueryBe isn't just a marketplace. It's a community of creators sharing their best work to help others build faster and better software.
@@ -206,7 +206,7 @@ export default function Home() {
               transition={{ duration: 1 }}
               className="relative"
             >
-              <div className="absolute inset-0 bg-brand-yellow/10 blur-[80px] rounded-full -z-10" />
+              <div className="absolute inset-0 bg-brand-neon/10 blur-[80px] rounded-full -z-10" />
               <img 
                 src={servicesIllustration} 
                 alt="Developer Community" 
@@ -269,7 +269,7 @@ export default function Home() {
               <h2 className="text-3xl md:text-4xl font-display text-white mb-6 tracking-tight">Popular Categories</h2>
               <p className="text-gray-400 font-light text-lg">Find the perfect foundation for your next project across various domains.</p>
             </div>
-            <Link to="/marketplace" className="text-[10px] font-mono uppercase tracking-[0.2em] text-white border-b border-white/20 pb-2 hover:text-brand-yellow hover:border-brand-yellow transition-all">
+            <Link to="/marketplace" className="text-[10px] font-mono uppercase tracking-[0.2em] text-white border-b border-white/20 pb-2 hover:text-brand-neon hover:border-brand-neon transition-all">
               All Categories
             </Link>
           </div>
@@ -327,21 +327,21 @@ export default function Home() {
       </section>
 
       {/* Features Section */}
-      <section className="py-16 border-t border-white/5 bg-brand-yellow/5">
+      <section className="py-16 border-t border-white/5 bg-brand-neon/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-20">
             <FeatureCard 
-              icon={<Zap size={24} strokeWidth={1.5} className="text-brand-yellow" />}
+              icon={<Zap size={24} strokeWidth={1.5} className="text-brand-neon" />}
               title="Instant Delivery"
               description="Get immediate access to your purchased source code and documentation right after checkout."
             />
             <FeatureCard 
-              icon={<Shield size={24} strokeWidth={1.5} className="text-brand-yellow" />}
+              icon={<Shield size={24} strokeWidth={1.5} className="text-brand-neon" />}
               title="Verified Quality"
               description="Every script is manually reviewed by our team to ensure it meets our strict coding standards."
             />
             <FeatureCard 
-              icon={<BarChart3 size={24} strokeWidth={1.5} className="text-brand-yellow" />}
+              icon={<BarChart3 size={24} strokeWidth={1.5} className="text-brand-neon" />}
               title="Fair Licensing"
               description="Clear, simple licensing terms that protect both buyers and sellers in every transaction."
             />
@@ -351,13 +351,13 @@ export default function Home() {
 
       {/* Final CTA Section */}
       <section className="py-20 relative overflow-hidden">
-        <div className="absolute inset-0 bg-brand-yellow/5 -z-10" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-yellow/10 blur-[120px] rounded-full -z-10" />
+        <div className="absolute inset-0 bg-brand-neon/5 -z-10" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-neon/10 blur-[120px] rounded-full -z-10" />
         
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl md:text-6xl font-display text-white mb-8 tracking-tighter leading-none">
             Ready to build your <br />
-            <span className="text-brand-yellow italic font-light">next big thing?</span>
+            <span className="text-brand-neon italic font-light">next big thing?</span>
           </h2>
           <p className="text-gray-400 text-xl font-light mb-12 max-w-2xl mx-auto leading-relaxed">
             Join the elite community of developers building the future of software. Start browsing or list your own assets today.
@@ -380,7 +380,7 @@ export default function Home() {
 function StatItem({ icon, value, label }) {
   return (
     <div className="flex flex-col items-center text-center">
-      <div className="text-brand-yellow/40 mb-4">
+      <div className="text-brand-neon/40 mb-4">
         {icon}
       </div>
       <div className="text-3xl md:text-4xl font-display font-light text-white mb-2 tracking-tight">{value}</div>
@@ -398,7 +398,7 @@ function FaqItem({ index, isOpen, toggle, question, answer }) {
       >
         <span className="text-lg font-display font-light text-white transition-colors">{question}</span>
         <div className={`w-8 h-8 rounded-full glass flex items-center justify-center transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}>
-          {isOpen ? <Minus size={16} className="text-brand-yellow" /> : <Plus size={16} className="text-white/40" />}
+          {isOpen ? <Minus size={16} className="text-brand-neon" /> : <Plus size={16} className="text-white/40" />}
         </div>
       </button>
       <motion.div
@@ -441,7 +441,7 @@ function CategoryCard({ title, count }) {
   return (
     <div className="glass p-8 rounded-2xl flex flex-col gap-4 cursor-pointer hover:border-white/20 transition-all">
       <h3 className="text-lg font-display font-light text-white">{title}</h3>
-      <span className="text-[10px] font-mono text-brand-yellow uppercase tracking-[0.2em]">{count} items</span>
+      <span className="text-[10px] font-mono text-brand-neon uppercase tracking-[0.2em]">{count} items</span>
     </div>
   );
 }
@@ -459,13 +459,13 @@ function FeaturedCard({ id, image, title, price, category }) {
           className="w-full h-full object-cover transition-transform duration-700 grayscale-[0.2] group-hover:scale-110 group-hover:grayscale-0" 
           referrerPolicy="no-referrer"
         />
-        <div className="absolute top-6 right-6 glass px-3 py-1.5 rounded-md text-xs font-mono font-bold text-brand-yellow shadow-xl">
+        <div className="absolute top-6 right-6 glass px-3 py-1.5 rounded-md text-xs font-mono font-bold text-brand-neon shadow-xl">
           {price}
         </div>
       </div>
       <div className="p-8 flex-1 flex flex-col">
-        <span className="text-[10px] font-mono font-medium uppercase tracking-[0.3em] text-brand-yellow/60 mb-3 block">{category}</span>
-        <h3 className="text-2xl font-display font-light text-white tracking-tight leading-tight group-hover:text-brand-yellow transition-colors mb-6">{title}</h3>
+        <span className="text-[10px] font-mono font-medium uppercase tracking-[0.3em] text-brand-neon/60 mb-3 block">{category}</span>
+        <h3 className="text-2xl font-display font-light text-white tracking-tight leading-tight group-hover:text-brand-neon transition-colors mb-6">{title}</h3>
         
         <div className="mt-auto flex justify-center">
           <Link 

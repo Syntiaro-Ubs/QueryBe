@@ -122,7 +122,7 @@ export default function Checkout() {
                         <input 
                           {...billingForm.register('fullName')}
                           type="text" 
-                          className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${billingForm.formState.errors.fullName ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-yellow/30'}`} 
+                          className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${billingForm.formState.errors.fullName ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-neon/30'}`} 
                           placeholder="John Doe" 
                         />
                         {billingForm.formState.errors.fullName && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {billingForm.formState.errors.fullName.message}</p>}
@@ -132,7 +132,7 @@ export default function Checkout() {
                         <input 
                           {...billingForm.register('email')}
                           type="email" 
-                          className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${billingForm.formState.errors.email ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-yellow/30'}`} 
+                          className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${billingForm.formState.errors.email ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-neon/30'}`} 
                           placeholder="john@example.com" 
                         />
                         {billingForm.formState.errors.email && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {billingForm.formState.errors.email.message}</p>}
@@ -143,7 +143,7 @@ export default function Checkout() {
                       <input 
                         {...billingForm.register('company')}
                         type="text" 
-                        className="w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 focus:ring-brand-yellow/30 text-white" 
+                        className="w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 focus:ring-brand-neon/30 text-white" 
                         placeholder="QueryBe Inc." 
                       />
                     </div>
@@ -173,16 +173,16 @@ export default function Checkout() {
                   <div className="grid grid-cols-2 gap-4 mb-8">
                     <button 
                       onClick={() => setPaymentMethod('card')}
-                      className={`p-4 rounded-2xl border-2 transition-all flex flex-col items-center gap-2 ${paymentMethod === 'card' ? 'border-brand-yellow bg-brand-yellow/5' : 'border-white/5 bg-white/5 hover:border-white/20'}`}
+                      className={`p-4 rounded-2xl border-2 transition-all flex flex-col items-center gap-2 ${paymentMethod === 'card' ? 'border-brand-neon bg-brand-neon/5' : 'border-white/5 bg-white/5 hover:border-white/20'}`}
                     >
-                      <CreditCard className={paymentMethod === 'card' ? 'text-brand-yellow' : 'text-gray-500'} />
+                      <CreditCard className={paymentMethod === 'card' ? 'text-brand-neon' : 'text-gray-500'} />
                       <span className={`text-[10px] font-mono uppercase tracking-widest ${paymentMethod === 'card' ? 'text-white' : 'text-gray-500'}`}>Card</span>
                     </button>
                     <button 
                       onClick={() => setPaymentMethod('upi')}
-                      className={`p-4 rounded-2xl border-2 transition-all flex flex-col items-center gap-2 ${paymentMethod === 'upi' ? 'border-brand-yellow bg-brand-yellow/5' : 'border-white/5 bg-white/5 hover:border-white/20'}`}
+                      className={`p-4 rounded-2xl border-2 transition-all flex flex-col items-center gap-2 ${paymentMethod === 'upi' ? 'border-brand-neon bg-brand-neon/5' : 'border-white/5 bg-white/5 hover:border-white/20'}`}
                     >
-                      <Smartphone className={paymentMethod === 'upi' ? 'text-brand-yellow' : 'text-gray-500'} />
+                      <Smartphone className={paymentMethod === 'upi' ? 'text-brand-neon' : 'text-gray-500'} />
                       <span className={`text-[10px] font-mono uppercase tracking-widest ${paymentMethod === 'upi' ? 'text-white' : 'text-gray-500'}`}>UPI</span>
                     </button>
                   </div>
@@ -199,7 +199,7 @@ export default function Checkout() {
                             <input 
                               {...cardForm.register('cardNumber')}
                               type="text" 
-                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${cardForm.formState.errors.cardNumber ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-yellow/30'}`} 
+                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${cardForm.formState.errors.cardNumber ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-neon/30'}`} 
                               placeholder="1234 5678 1234 5678" 
                             />
                             <Lock className="absolute right-6 top-1/2 -translate-y-1/2 text-gray-600" size={16} />
@@ -212,7 +212,7 @@ export default function Checkout() {
                             <input 
                               {...cardForm.register('expiryDate')}
                               type="text" 
-                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${cardForm.formState.errors.expiryDate ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-yellow/30'}`} 
+                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${cardForm.formState.errors.expiryDate ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-neon/30'}`} 
                               placeholder="MM / YY" 
                             />
                             {cardForm.formState.errors.expiryDate && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {cardForm.formState.errors.expiryDate.message}</p>}
@@ -222,7 +222,7 @@ export default function Checkout() {
                             <input 
                               {...cardForm.register('cvc')}
                               type="text" 
-                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${cardForm.formState.errors.cvc ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-yellow/30'}`} 
+                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${cardForm.formState.errors.cvc ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-neon/30'}`} 
                               placeholder="***" 
                             />
                             {cardForm.formState.errors.cvc && <p className="text-[10px] text-red-400 font-mono mt-1 ml-1 flex items-center gap-1"><AlertCircle size={10} /> {cardForm.formState.errors.cvc.message}</p>}
@@ -237,7 +237,7 @@ export default function Checkout() {
                             <input 
                               {...upiForm.register('upiId')}
                               type="text" 
-                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${upiForm.formState.errors.upiId ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-yellow/30'}`} 
+                              className={`w-full px-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 transition-all text-white ${upiForm.formState.errors.upiId ? 'ring-2 ring-red-500/50' : 'focus:ring-brand-neon/30'}`} 
                               placeholder="username@upi" 
                             />
                             <Smartphone className="absolute right-6 top-1/2 -translate-y-1/2 text-gray-600" size={16} />
@@ -307,7 +307,7 @@ export default function Checkout() {
           {/* Right Column: Order Summary */}
           <div className="lg:col-span-1">
             <div className="glass rounded-[32px] p-8 border border-white/10 sticky top-24">
-              <h3 className="text-[10px] font-mono font-bold uppercase tracking-[0.3em] text-brand-yellow mb-8">Order Summary</h3>
+              <h3 className="text-[10px] font-mono font-bold uppercase tracking-[0.3em] text-brand-neon mb-8">Order Summary</h3>
               
               <div className="flex gap-4 mb-8">
                 <div className="w-20 h-20 rounded-xl overflow-hidden glass shrink-0">
@@ -330,17 +330,17 @@ export default function Checkout() {
                 </div>
                 <div className="flex justify-between text-lg pt-4 border-t border-white/5">
                   <span className="text-white font-display">Total</span>
-                  <span className="text-brand-yellow font-mono font-bold">{product.price}</span>
+                  <span className="text-brand-neon font-mono font-bold">{product.price}</span>
                 </div>
               </div>
 
               <div className="space-y-4">
                 <div className="flex items-center gap-3 text-[10px] font-mono text-gray-500 uppercase tracking-widest">
-                  <ShieldCheck size={14} className="text-brand-yellow" />
+                  <ShieldCheck size={14} className="text-brand-neon" />
                   Secure Checkout
                 </div>
                 <div className="flex items-center gap-3 text-[10px] font-mono text-gray-500 uppercase tracking-widest">
-                  <Mail size={14} className="text-brand-yellow" />
+                  <Mail size={14} className="text-brand-neon" />
                   Instant Email Delivery
                 </div>
               </div>
