@@ -162,17 +162,17 @@ export default function Marketplace() {
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
           <div className="max-w-xl">
             <h1 className="text-4xl md:text-5xl font-display text-white mb-6 tracking-tighter leading-none">
-              Browse <span className="text-brand-yellow italic font-light">Marketplace</span>
+              Browse <span className="text-brand-neon italic font-light">Marketplace</span>
             </h1>
             <p className="text-gray-400 font-light text-lg">Discover production-ready source code, verified by experts.</p>
           </div>
           
           <div className="relative w-full md:w-[400px]">
-            <Search className="absolute left-5 top-1/2 -translate-y-1/2 text-brand-yellow/50" size={18} />
+            <Search className="absolute left-5 top-1/2 -translate-y-1/2 text-brand-neon/50" size={18} />
             <input 
               type="text" 
               placeholder="Search by title, tag, or tech..." 
-              className="w-full pl-12 pr-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 focus:ring-brand-yellow/30 transition-all text-white placeholder:text-gray-600"
+              className="w-full pl-12 pr-6 py-4 glass rounded-xl text-sm font-light focus:outline-none focus:ring-2 focus:ring-brand-neon/30 transition-all text-white placeholder:text-gray-600"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />
@@ -188,8 +188,8 @@ export default function Marketplace() {
                 onClick={() => handleCategoryChange(cat)}
                 className={`px-4 py-1.5 rounded-full border text-[11px] font-mono uppercase tracking-widest transition-all ${
                   isActive 
-                    ? 'bg-brand-yellow text-brand-black border-brand-yellow shadow-[0_0_20px_rgba(255,215,0,0.2)]' 
-                    : 'glass text-gray-400 border-white/5 hover:border-brand-yellow/50 hover:text-white'
+                    ? 'bg-brand-neon text-brand-black border-brand-neon shadow-[0_0_20px_rgba(210,255,77,0.2)]' 
+                    : 'glass text-gray-400 border-white/5 hover:border-brand-neon/50 hover:text-white'
                 }`}
               >
                 {cat}
@@ -218,21 +218,21 @@ export default function Marketplace() {
                     className="w-full h-full object-cover transition-transform duration-700 grayscale-[0.2] group-hover:scale-110 group-hover:grayscale-0"
                     referrerPolicy="no-referrer"
                   />
-                  <div className="absolute top-6 right-6 glass px-3 py-1.5 rounded-md text-xs font-mono font-bold text-brand-yellow shadow-xl">
+                  <div className="absolute top-6 right-6 glass px-3 py-1.5 rounded-md text-xs font-mono font-bold text-brand-neon shadow-xl">
                     {item.price}
                   </div>
                 </div>
                 
                 <div className="p-8">
                   <div className="flex justify-between items-start mb-4">
-                    <span className="text-[10px] font-mono font-medium uppercase tracking-[0.3em] text-brand-yellow/60">{item.category}</span>
+                    <span className="text-[10px] font-mono font-medium uppercase tracking-[0.3em] text-brand-neon/60">{item.category}</span>
                     <div className="flex items-center gap-1.5 text-[10px] font-mono text-gray-500">
-                      <Star size={12} className="text-brand-yellow fill-brand-yellow" />
+                      <Star size={12} className="text-brand-neon fill-brand-neon" />
                       <span className="text-white">{item.rating}</span>
                       <span className="opacity-50">({item.reviews})</span>
                     </div>
                   </div>
-                  <h3 className="text-2xl font-display font-light text-white mb-6 tracking-tight transition-colors leading-tight group-hover:text-brand-yellow">{item.title}</h3>
+                  <h3 className="text-2xl font-display font-light text-white mb-6 tracking-tight transition-colors leading-tight group-hover:text-brand-neon">{item.title}</h3>
                   
                   <div className="flex flex-wrap gap-2 mb-8">
                     {item.tags.map(tag => (
@@ -265,7 +265,7 @@ export default function Marketplace() {
                 setSearchQuery("");
                 setSearchParams({});
               }}
-              className="text-[10px] font-mono uppercase tracking-[0.2em] text-white border-b border-white/20 pb-2 hover:text-brand-yellow hover:border-brand-yellow transition-all"
+              className="text-[10px] font-mono uppercase tracking-[0.2em] text-white border-b border-white/20 pb-2 hover:text-brand-neon hover:border-brand-neon transition-all"
             >
               Clear all filters
             </button>

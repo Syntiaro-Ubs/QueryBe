@@ -13,7 +13,7 @@ export default function Navbar() {
     }`;
 
   const hoverIndicator = (
-    <div className="absolute bottom-0 left-0 w-full h-0.5 bg-brand-yellow scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
+    <div className="absolute bottom-0 left-0 w-full h-0.5 bg-brand-neon scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
   );
 
   return (
@@ -25,12 +25,12 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-10">
+          <div className="hidden md:flex items-center gap-6 lg:gap-8">
             <NavLink to="/" className={navLinkClasses}>
               {({ isActive }) => (
                 <>
                   Home
-                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-yellow origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
+                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-neon origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
                 </>
               )}
             </NavLink>
@@ -38,7 +38,7 @@ export default function Navbar() {
               {({ isActive }) => (
                 <>
                   Marketplace
-                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-yellow origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
+                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-neon origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
                 </>
               )}
             </NavLink>
@@ -46,7 +46,7 @@ export default function Navbar() {
               {({ isActive }) => (
                 <>
                   Services
-                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-yellow origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
+                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-neon origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
                 </>
               )}
             </NavLink>
@@ -54,7 +54,15 @@ export default function Navbar() {
               {({ isActive }) => (
                 <>
                   Digital Marketing
-                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-yellow origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
+                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-neon origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
+                </>
+              )}
+            </NavLink>
+            <NavLink to="/gov-tenders" className={navLinkClasses}>
+              {({ isActive }) => (
+                <>
+                  Gov Tenders
+                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-neon origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
                 </>
               )}
             </NavLink>
@@ -62,7 +70,7 @@ export default function Navbar() {
               {({ isActive }) => (
                 <>
                   Contact
-                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-yellow origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
+                  <div className={`absolute -bottom-1 left-0 w-full h-0.5 bg-brand-neon origin-left transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
                 </>
               )}
             </NavLink>
@@ -94,15 +102,16 @@ export default function Navbar() {
           exit={{ opacity: 0, height: 0 }}
           className="md:hidden glass border-t border-white/10 px-6 py-8 flex flex-col gap-6"
         >
-          <Link to="/" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-yellow transition-colors">Home</Link>
-          <Link to="/marketplace" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-yellow transition-colors">Marketplace</Link>
-          <Link to="/services" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-yellow transition-colors">Services</Link>
-          <Link to="/digital-marketing" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-yellow transition-colors">Digital Marketing</Link>
-          <Link to="/contact" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-yellow transition-colors">Contact</Link>
+          <Link to="/" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-neon transition-colors">Home</Link>
+          <Link to="/marketplace" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-neon transition-colors">Marketplace</Link>
+          <Link to="/services" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-neon transition-colors">Services</Link>
+          <Link to="/digital-marketing" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-neon transition-colors">Digital Marketing</Link>
+          <Link to="/gov-tenders" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-neon transition-colors">Gov Tenders</Link>
+          <Link to="/contact" onClick={() => setIsOpen(false)} className="text-[1.35rem] leading-none font-display font-medium text-white hover:text-brand-neon transition-colors">Contact</Link>
           <Link 
             to="/sell" 
             onClick={() => setIsOpen(false)} 
-            className="inline-flex w-fit self-start items-center justify-center rounded-xl bg-brand-yellow px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-black shadow-[0_16px_32px_-18px_rgba(255,215,0,0.35)] transition-all hover:bg-white"
+            className="inline-flex w-fit self-start items-center justify-center rounded-xl bg-brand-neon px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-black shadow-[0_16px_32px_-18px_rgba(210,255,77,0.35)] transition-all hover:bg-white"
           >
             Start Selling
           </Link>

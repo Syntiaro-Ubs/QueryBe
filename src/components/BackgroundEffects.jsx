@@ -27,7 +27,7 @@ export default function BackgroundEffects() {
           repeat: Infinity,
           ease: "linear"
         }}
-        className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-brand-yellow/5 blur-[120px] rounded-full"
+        className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-brand-neon/5 blur-[120px] rounded-full"
       />
       
       <motion.div 
@@ -40,7 +40,7 @@ export default function BackgroundEffects() {
           repeat: Infinity,
           ease: "linear"
         }}
-        className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-brand-yellow/3 blur-[150px] rounded-full"
+        className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-brand-neon/3 blur-[150px] rounded-full"
       />
     </div>
   );
